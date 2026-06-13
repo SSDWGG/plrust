@@ -2,25 +2,25 @@
 
 # PL/Rust: A Trusted Procedural Language Handler for Rust
 
-[PL/Rust](https://tcdi.github.io/plrust/spi.html) is a loadable procedural language that enables [writing PostgreSQL functions in the Rust programming language](https://tcdi.github.io/plrust/use-plrust.html). These functions are compiled to native machine code. Unlike other procedural languages, PL/Rust functions are not interpreted.
+[PL/Rust](https://pgcentralfoundation.github.io/plrust/spi.html) is a loadable procedural language that enables [writing PostgreSQL functions in the Rust programming language](https://pgcentralfoundation.github.io/plrust/use-plrust.html). These functions are compiled to native machine code. Unlike other procedural languages, PL/Rust functions are not interpreted.
 
 The primary advantages of PL/Rust include writing natively-compiled functions to achieve the absolute best performance,
 access to Rust's large development ecosystem, and Rust's compile-time safety guarantees.
 
-PL/Rust provides access to Postgres' [Server Programming Interface](https://tcdi.github.io/plrust/spi.html) ([SPI](https://tcdi.github.io/plrust/spi.html)) including dynamic queries, prepared
-statements, and cursors. It also provides safe Rust types over most of Postgres built-in [data types](https://tcdi.github.io/plrust/data-types.html), including (but
-not limited to), `TEXT`, `INT`/`BIGINT`, `NUMERIC`, `FLOAT`/`DOUBLE PRECISION`, `JSON`/`JSONB`, arrays, and more. You can also use PL/Rust to write [trigger functions](https://tcdi.github.io/plrust/triggers.html).
+PL/Rust provides access to Postgres' [Server Programming Interface](https://pgcentralfoundation.github.io/plrust/spi.html) ([SPI](https://pgcentralfoundation.github.io/plrust/spi.html)) including dynamic queries, prepared
+statements, and cursors. It also provides safe Rust types over most of Postgres built-in [data types](https://pgcentralfoundation.github.io/plrust/data-types.html), including (but
+not limited to), `TEXT`, `INT`/`BIGINT`, `NUMERIC`, `FLOAT`/`DOUBLE PRECISION`, `JSON`/`JSONB`, arrays, and more. You can also use PL/Rust to write [trigger functions](https://pgcentralfoundation.github.io/plrust/triggers.html).
 
-On x86_64 and aarch64 Linux systems PL/Rust can be a "[trusted](https://tcdi.github.io/plrust/trusted-untrusted.html)" procedural language, assuming the proper compilation requirements are met. On other systems, it is perfectly usable as an "[untrusted](https://tcdi.github.io/plrust/trusted-untrusted.html)" language but cannot provide the same level of safety guarantees.
+On x86_64 and aarch64 Linux systems PL/Rust can be a "[trusted](https://pgcentralfoundation.github.io/plrust/trusted-untrusted.html)" procedural language, assuming the proper compilation requirements are met. On other systems, it is perfectly usable as an "[untrusted](https://pgcentralfoundation.github.io/plrust/trusted-untrusted.html)" language but cannot provide the same level of safety guarantees.
 
 # Documentation
 
-PL/Rust's [documentation](https://tcdi.github.io/plrust) can be found at https://tcdi.github.io/plrust.  Also see the 
+PL/Rust's [documentation](https://pgcentralfoundation.github.io/plrust) can be found at https://pgcentralfoundation.github.io/plrust.  Also see the 
 [`plrust-trusted-pgrx`](https://docs.rs/plrust-trusted-pgrx/latest/plrust_trusted_pgrx/) Rust documentation.
 
 # Install on Debian today!
 
-Head on over to the PL/Rust [releases page](https://github.com/tcdi/plrust/releases) to get the latest release and check out [the documentation page](https://tcdi.github.io/plrust/install-plrust-on-debian-ubuntu.html) to get started with PL/Rust.
+Head on over to the PL/Rust [releases page](https://github.com/pgcentralfoundation/plrust/releases) to get the latest release and check out [the documentation page](https://pgcentralfoundation.github.io/plrust/install-plrust-on-debian-ubuntu.html) to get started with PL/Rust.
 
 
 # Quick Example
@@ -38,7 +38,7 @@ add_two_numbers
                4
 ```
 
-PL/Rust itself is a [`pgrx`](https://github.com/tcdi/pgrx)-based Postgres extension.  Furthermore, each `LANGUAGE
+PL/Rust itself is a [`pgrx`](https://github.com/pgcentralfoundation/pgrx)-based Postgres extension.  Furthermore, each `LANGUAGE
 plrust` function are themselves mini-pgrx extensions. `pgrx`is a generalized framework for developing Postgres extensions 
 with Rust.  Like this project, `pgrx` is developed by [TCDI](https://www.tcdi.com).
 
@@ -49,23 +49,23 @@ The following sections discuss PL/Rusts safety guarantees, configuration setting
 
 Installing PL/Rust and especially `postgrestd` requires a normal installation of Rust via
 [`rustup`](https://rustup.rs) and for the relevant locations to be writeable on the building host.
-See the [Install PL/Rust](https://tcdi.github.io/plrust/install-plrust.html)
+See the [Install PL/Rust](https://pgcentralfoundation.github.io/plrust/install-plrust.html)
 section of the documentation for notes on installing PL/Rust and its dependencies.
 
-Debian packages are also available -- see [the documentation page](https://tcdi.github.io/plrust/install-plrust-on-debian-ubuntu.html) for installation instructions.
+Debian packages are also available -- see [the documentation page](https://pgcentralfoundation.github.io/plrust/install-plrust-on-debian-ubuntu.html) for installation instructions.
 
 
 ## Cross Compilation Support
 
 See the
-[Cross compliation](https://tcdi.github.io/plrust/install-cross-compile.html)
+[Cross compliation](https://pgcentralfoundation.github.io/plrust/install-cross-compile.html)
 section of the documentation for cross-compilation details.
 
 
 
 ## Configuration
 
-See the [PostgreSQL Configuration](https://tcdi.github.io/plrust/config-pg.html)
+See the [PostgreSQL Configuration](https://pgcentralfoundation.github.io/plrust/config-pg.html)
 section of the documentation for notes on configuring PL/Rust in
 `postgresql.conf`.
 
@@ -75,13 +75,13 @@ section of the documentation for notes on configuring PL/Rust in
 
 ## Lints
 
-See the [Lints section](https://tcdi.github.io/plrust/config-lints.html)
+See the [Lints section](https://pgcentralfoundation.github.io/plrust/config-lints.html)
 of the documentation.
 
 
 ## Environment Variables
 
-See the [Environment variables section](https://tcdi.github.io/plrust/config-env-var.html)
+See the [Environment variables section](https://pgcentralfoundation.github.io/plrust/config-env-var.html)
 of the documentation.
 
 
@@ -100,7 +100,7 @@ $ cargo pgrx init
 Then clone this repository and build/run PL/Rust once to complete the `cargo-pgrx` environment initialization:
 
 ```bash
-$ git clone https://github.com/tcdi/plrust.git
+$ git clone https://github.com/pgcentralfoundation/plrust.git
 $ cd plrust
 
 # build plrustc, our custom rustc driver and copy it to ~/.cargo/bin
